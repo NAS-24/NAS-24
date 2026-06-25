@@ -37,7 +37,7 @@
 
 Final-year **Computer Engineering** undergraduate who builds and ships — not just prototypes that die in a `README`, but **live, production-deployed systems**. My focus is backend architecture, **concurrency**, and clean software design, with a growing specialization in **agentic AI systems** that reason, not just respond.
 
-I've independently designed and shipped three production systems: a concurrent async vulnerability scanner, a published browser extension on the **Microsoft Edge Add-ons Store**, and an autonomous monitoring daemon — each one solo-built end-to-end, from architecture to deployment.
+I've independently designed and shipped two production systems end-to-end, from architecture to deployment: a concurrent async vulnerability scanner and an autonomous monitoring daemon. I also co-built a third — a published browser extension on the **Microsoft Edge Add-ons Store** — as part of a 2-person team.
 
 I'm a **two-time national hackathon finalist** (3,500+ participants) — comfortable building functional, demo-ready systems under brutal time constraints, including once with zero stable WiFi.
 
@@ -118,7 +118,7 @@ Solo-built at **Devlynix Buildathon 2.0** (June 2026). A FastAPI backend running
 |---|---|---|---|---|
 | FastAPI · asyncio · Pydantic v2 | 7 concurrent scanners | 10–15s → **2–3s** scan time | OWASP Top 10 (2025) aligned | Solo build, 24 commits, 72-hr sprint |
 
-🔗 **[Live Demo](https://github.com/NAS-24)** · **[Repository](https://github.com/NAS-24)**
+🔗 **[Live Demo](https://devlynix-buildathon-vuln-scanner.vercel.app/)** · **[Repository](https://github.com/NAS-24/devlynix-buildathon-vuln-scanner)**
 
 </details>
 
@@ -132,7 +132,7 @@ Originated at **MumbaiHacks 2025**, now a maintained, live product on the **Micr
 |---|---|---|---|---|
 | FastAPI · Manifest V3 JS · Groq · Tavily | Live on Edge Add-ons Store | 30s+ → **<4s** latency (-87%) | DOM-safe injection, no third-party data leak | 19 downloads, hackathon → live product |
 
-🔗 **[Live Extension](https://github.com/NAS-24)** · **[Repository](https://github.com/NAS-24)**
+🔗 **[Live Extension](https://credible-website.vercel.app/)** · **[Repository](https://github.com/NAS-24/Credible-FactChecker)**
 
 </details>
 
@@ -146,7 +146,7 @@ A personal project: a tick-based scheduler daemon that watches user-defined web 
 |---|---|---|---|---|
 | Python · PostgreSQL · Telegram Bot API | Tick-based scheduler daemon | Fixed process-freezing blocking call | Resolved storage-layer race condition | State survives restarts, anti-bot resilient |
 
-🔗 **[Repository](https://github.com/NAS-24)** · 🏗️ *In Progress*
+🔗 **[Telegram Bot](https://t.me/look_out_dev_bot)** · 🏗️ *In Progress*
 
 </details>
 
@@ -160,7 +160,7 @@ Built at **Codelite 2.0** (Pune). An agentic ReAct-loop auditor (LangGraph + Fas
 |---|---|---|---|---|
 | LangGraph · FastAPI · ReAct agent loop | 3 registry sources cross-checked | Self-healing fallback on scrape failure | Registry-verified claims only | Built full pipeline in 24-hr window |
 
-🔗 **[Repository](https://github.com/NAS-24)** · 🏆 *Finals Qualifier*
+🔗 **[Repository](https://github.com/NAS-24/GreenSignal)** · 🏆 *Finals Qualifier*
 
 </details>
 
